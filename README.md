@@ -3,9 +3,8 @@ ECE hardware project for a microcontroller-based digital camera.
 
 A custom digital camera built around an **ESP32-S3**, **OV5640 camera sensor**, **ILI9341 TFT display**, and **microSD card**. The camera provides a live viewfinder, captures high-resolution JPEG images, saves them to removable storage, and includes an on-device gallery for reviewing photos.
 
-The project combines embedded programming, camera interfacing, image decoding, SPI bus sharing, memory management, power-system design, and custom PCB development.
+## Skills & Technologies
 
-> **Project status:** The breadboard prototype and camera firmware are functional. The custom KiCad schematic and PCB have been completed but have not yet been manufactured or assembled.
 
 ## Features
 

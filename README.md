@@ -5,7 +5,9 @@ A custom digital camera built around an **ESP32-S3**, **OV5640 camera sensor**, 
 
 ## Skills & Technologies
 * Systems Architecture & Bring-up: **Hardware-software integration and co-debugging**, **System-level architecture tradeoffs**.
+  
 * Hardware & PCB design: **High-speed digital interfaces and signal integrity**, **KiCad PCB design**, **Power integrity and power architecture**, **Component selection and datasheet referencing**.
+  
 * Embedded Systems & Firmware: **Embedded firmware**, **Memory management**, **Peripheral protocols and Bus architecture**, **Hardware bring-up methodology**.
 
 ## Features

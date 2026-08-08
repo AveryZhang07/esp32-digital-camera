@@ -8,7 +8,7 @@ A custom digital camera built around an **ESP32-S3**. The camera provides a live
   
 * Hardware & PCB design: **High-speed digital interfaces and signal integrity**, **KiCad PCB design**, **Power integrity and power architecture**, **Component selection and datasheet referencing**.
   
-* Embedded Systems & Firmware: **Embedded firmware**, **Memory management**, **Peripheral protocols and Bus architecture**, **Hardware bring-up methodology**.
+* Embedded Systems & Firmware: **Embedded firmware**, **Memory management**, **Peripheral protocols and bus architecture**, **Hardware initialization methodology**.
 
 ## Features
 

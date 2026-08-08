@@ -1,7 +1,7 @@
 # esp32-digital-camera
 ECE hardware project for a microcontroller-based digital camera.
 
-A custom digital camera built around an **ESP32-S3**, **OV5640 camera sensor**, **ILI9341 TFT display**, and **microSD card**. The camera provides a live viewfinder, captures high-resolution JPEG images, saves them to removable storage, and includes an on-device gallery for reviewing photos.
+A custom digital camera built around an **ESP32-S3**. The camera provides a live viewfinder, captures high-resolution JPEG images, saves them to removable storage, and includes an on-device gallery for reviewing photos.
 
 ## Skills & Technologies
 * Systems Architecture & Bring-up: **Hardware-software integration and co-debugging**, **System-level architecture tradeoffs**.
